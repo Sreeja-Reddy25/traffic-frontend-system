@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  background: #eaeaea;
+}
+
+/* Intersection */
+.intersection {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: #ccc;
+  overflow: hidden;
+}
+
+.road {
+  position: absolute;
+  background: #333;
+}
+
+.road.vertical {
+  width: 200px;
+  height: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.road.horizontal {
+  height: 200px;
+  width: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Traffic Light */
+.traffic-light-container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.traffic-light {
+  background: #111;
+  padding: 10px;
+  border-radius: 10px;
+  width: 60px;
+}
+
+.light {
+  width: 40px;
+  height: 40px;
+  margin: 5px auto;
+  border-radius: 50%;
+  background: #444;
+}
+
+.light.red.on {
+  background: red;
+}
+
+.light.yellow.on {
+  background: yellow;
+}
+
+.light.green.on {
+  background: green;
+}
+
+/* CCTV Cameras */
+.cctv {
+  width: 30px;
+  height: 30px;
+  background: black;
+  border-radius: 5px;
+  position: absolute;
+}
+
+.cctv-top-left {
+  top: 10px;
+  left: 10px;
+}
+
+.cctv-top-right {
+  top: 10px;
+  right: 10px;
+}
+
+.cctv-bottom-left {
+  bottom: 10px;
+  left: 10px;
+}
+
+.cctv-bottom-right {
+  bottom: 10px;
+  right: 10px;
+}
+
+/* Cars */
+.car {
+  width: 50px;
+  height: 30px;
+  background: red;
+  position: absolute;
+  border-radius: 5px;
+}
+
+/* Car Animations */
+.car-right {
+  top: 48%;
+  left: -60px;
+  animation: moveRight 6s linear infinite;
+}
+
+.car-left {
+  top: 52%;
+  right: -60px;
+  animation: moveLeft 6s linear infinite;
+}
+
+.car-down {
+  left: 48%;
+  top: -60px;
+  animation: moveDown 6s linear infinite;
+}
+
+.car-up {
+  left: 52%;
+  bottom: -60px;
+  animation: moveUp 6s linear infinite;
+}
+
+@keyframes moveRight {
+  from {
+    left: -60px;
+  }
+  to {
+    left: 110%;
+  }
+}
+
+@keyframes moveLeft {
+  from {
+    right: -60px;
+  }
+  to {
+    right: 110%;
+  }
+}
+
+@keyframes moveDown {
+  from {
+    top: -60px;
+  }
+  to {
+    top: 110%;
+  }
+}
+
+@keyframes moveUp {
+  from {
+    bottom: -60px;
+  }
+  to {
+    bottom: 110%;
+  }
+}

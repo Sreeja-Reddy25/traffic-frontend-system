@@ -1,0 +1,33 @@
+.traffic-light {
+  width: 60px;
+  background: black;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.light {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: grey;
+  opacity: 0.3;
+}
+
+.light.active {
+  opacity: 1;
+}
+
+.red.active {
+  background: red;
+}
+
+.yellow.active {
+  background: yellow;
+}
+
+.green.active {
+  background: green;
+}
